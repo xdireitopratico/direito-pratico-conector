@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "direito-pratico",
+  "version": "0.2.0",
+  "description": "Seu escritório no Direito Prático, conectado à IA que você usa.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Direito Prático",
+        "shortDescription": "Seu escritório no Direito Prático, conectado à IA que você usa.",
+        "longDescription": "Busque e use as ferramentas disponíveis para sua conta, com o papel e as alçadas definidos no Direito Prático.",
+        "developerName": "Direito Prático",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://www.direitopratico.com.br",
+        "privacyPolicyURL": "https://www.direitopratico.com.br/politica-privacidade",
+        "termsOfServiceURL": "https://www.direitopratico.com.br/termos-de-uso",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

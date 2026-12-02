@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "direito-pratico": {
+      "type": "streamable-http",
+      "url": "https://www.direitopratico.com.br/functions/v1/mcp"
+    }
+  }
+}
