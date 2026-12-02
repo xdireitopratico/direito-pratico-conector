@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "direito-pratico",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Seu escritório no Direito Prático, conectado à IA que você usa.",
   "extensions": {
     "com.openai": {
